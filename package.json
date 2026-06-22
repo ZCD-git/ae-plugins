@@ -1,0 +1,11 @@
+{
+  "name": "ae-plugins",
+  "version": "0.1.0",
+  "description": "After Effects plugins",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "watch": "node scripts/build.js --watch",
+    "clean": "node scripts/clean.js"
+  },
+  "devDependencies": {}
+}
